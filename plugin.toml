@@ -1,0 +1,7 @@
+[plugin]
+name = "highlight"
+version = "0.1.0"
+description = "Syntax highlighting via Prism.js with autoloader"
+author = "Eduardo Stuart"
+
+[config]
